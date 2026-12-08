@@ -1,0 +1,82 @@
+{
+  "_nota": "Patrones editoriales para revisar en contexto. Las entradas de comodines, conectores y causales son frases literales. Las otras listas contienen expresiones regulares.",
+  "_fuentes": [
+    "https://dialnet.unirioja.es/servlet/articulo?codigo=10972020",
+    "https://www.gub.uy/ayuda/comunicacion/publicaciones/guia-lenguaje-claro/pautas-para-redaccion-clara/preferir-voz-activa",
+    "https://www.asale.org/sites/default/files/2025-10/Gu%C3%ADa%20panhisp%C3%A1nica%20de%20lenguaje%20claro%20y%20accesible.pdf",
+    "https://www.assertion-evidence.com/"
+  ],
+  "comodines": [
+    "crucial",
+    "fundamental",
+    "esencial",
+    "integral",
+    "potenciar",
+    "aprovechar",
+    "impulsar",
+    "transformar",
+    "innovador",
+    "sinergia",
+    "holístico",
+    "robusto",
+    "robusta",
+    "robustos",
+    "robustas",
+    "desafío",
+    "toma de decisiones",
+    "significativo",
+    "significativa",
+    "clave"
+  ],
+  "formulas": [
+    "\\bno\\s+se\\s+trata\\s+de\\b[^.!?]{1,120}\\bsino\\s+de\\b",
+    "\\bno\\s+s[oó]lo\\b[^.!?]{1,120}\\bsino(?:\\s+tambi[eé]n)?\\b",
+    "\\bm[aá]s\\s+que\\b[^.!?]{1,90},\\s+es\\b",
+    "\\ben\\s+un\\s+mundo\\s+cada\\s+vez\\s+m[aá]s\\b",
+    "\\b(?:imaginemos|imagina)\\s+un\\s+mundo\\b"
+  ],
+  "conectores": [
+    "en el marco de",
+    "cabe destacar",
+    "es importante señalar",
+    "vale la pena mencionar",
+    "en resumen",
+    "en conclusión",
+    "sin duda",
+    "lo que permite"
+  ],
+  "titulo_pregunta": [
+    "^\\s*¿",
+    "\\?\\s*$",
+    "^\\s*(?:qué|cómo|cuánt[oa]s?|por qué|para qué|dónde|cuál(?:es)?)\\b"
+  ],
+  "tipografia": {
+    "raya": "—",
+    "comillas_rectas": "\"",
+    "comillas_tipograficas_inglesas": "[“”]",
+    "punto_decimal": "(?<![\\w.])\\d+\\.(?!\\d{3}(?:\\.\\d{3})*(?![\\w.]))\\d+(?![\\w.])",
+    "punto_medio": "·"
+  },
+  "causales": [
+    "afecta",
+    "afectan",
+    "determina",
+    "determinan",
+    "causa",
+    "causan",
+    "provoca",
+    "provocan",
+    "predice",
+    "predicen",
+    "anticipa",
+    "anticipan",
+    "aumenta",
+    "aumentan",
+    "disminuye",
+    "disminuyen",
+    "impacto"
+  ],
+  "fin_guion": [
+    "^\\s*(?:#{1,6}\\s*)?(?:respuestas\\s+preparadas|preguntas\\s+y\\s+respuestas|preguntas\\s+previstas|preguntas\\s+de\\s+respaldo|respaldo\\s+para\\s+preguntas)\\s*[:.]?\\s*$"
+  ]
+}

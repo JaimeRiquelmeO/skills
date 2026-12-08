@@ -1,0 +1,113 @@
+{
+  "_comentario": "Ficha de estilo de ejemplo. Cada proyecto copia este archivo, lo ajusta en la etapa de estilo y lo pasa a todos los scripts. Los colores son de ejemplo y neutros: no son una paleta recomendada para todo.",
+  "nombre": "Ejemplo neutro",
+  "idioma": "es-CL",
+  "tamano_pt": {
+    "ancho": 960,
+    "alto": 540
+  },
+  "fuentes": {
+    "titulos": "Franklin Gothic Demi",
+    "cuerpo": "Franklin Gothic Book",
+    "archivo_titulos": null,
+    "archivo_cuerpo": null,
+    "_nota": "Una sola familia; la jerarquía sale del tamaño y el peso. Debe estar instalada en el equipo que guarda el PPTX final para poder incrustarla completa. Los archivo_* son opcionales: ruta al .ttf/.otf, relativa a esta ficha, sólo si el kit avisa que mide con una fuente sustituta."
+  },
+  "tema": {
+    "dk1": "2E3338",
+    "lt1": "FFFFFF",
+    "dk2": "2F5D50",
+    "lt2": "EEF2EF",
+    "accent1": "2F5D50",
+    "accent2": "A6421C",
+    "accent3": "5C636A",
+    "accent4": "3E7C6B",
+    "accent5": "C8642C",
+    "accent6": "DADCDF",
+    "hlink": "2F5D50",
+    "folHlink": "5C636A"
+  },
+  "roles": {
+    "texto": "tx1",
+    "fondo": "bg1",
+    "texto_estructura": "tx2",
+    "fondo_suave": "bg2",
+    "estructura": "accent1",
+    "acento": "accent2",
+    "texto_secundario": "accent3",
+    "estructura_clara": "accent4",
+    "acento_claro": "accent5",
+    "linea": "accent6",
+    "_nota": "Los roles son lo único que usan los generadores. 'estructura_clara', 'acento_claro' y 'linea' no alcanzan 4,5:1 sobre blanco: sólo formas, barras y líneas, nunca texto."
+  },
+  "tamanos_pt": {
+    "titulo": 28,
+    "titulo_portada": 40,
+    "cuerpo": 20,
+    "rotulo": 18,
+    "credito": 12,
+    "minimo_texto": 18,
+    "minimo_credito": 12,
+    "minimo_titulo": 24
+  },
+  "reticula_pt": {
+    "titulo": [
+      48,
+      24,
+      864,
+      72
+    ],
+    "zona_util": [
+      48,
+      112,
+      864,
+      376
+    ],
+    "numero": [
+      852,
+      500,
+      60,
+      24
+    ],
+    "_nota": "Rectángulos [x, y, ancho, alto] en puntos sobre la lámina. La zona útil es donde van evidencia y rótulos."
+  },
+  "contraste": {
+    "texto_minimo": 4.5,
+    "texto_grande_minimo": 3.0,
+    "texto_grande_desde_pt": 18,
+    "_nota": "4,5:1 para todo texto que se lee; 3:1 sólo para texto grande en portada y cierre sobre fondos de marca."
+  },
+  "limites": {
+    "palabras_cuerpo": 40,
+    "palabras_titulo": [
+      6,
+      16
+    ],
+    "lineas_titulo": 2,
+    "palabras_notas": [
+      60,
+      140
+    ],
+    "negritas_por_lamina": 1
+  },
+  "guion": {
+    "duracion_min": 15,
+    "palabras_por_minuto": 120,
+    "segundos_por_cambio": 2,
+    "margen_min": 1.5
+  },
+  "marca": {
+    "logo": null,
+    "logo_rect_pt": null,
+    "fondo_portada": null,
+    "rol_texto_portada": "texto",
+    "_nota": "rol_texto_portada es el rol del texto de portada y cierre (otro si el fondo de portada es oscuro). Rutas opcionales a imágenes institucionales (PNG/EMF). Se usan tal cual, sin recolorear ni estirar. Con null, la plantilla queda limpia."
+  },
+  "numeracion": {
+    "mostrar_total": false,
+    "en_portada": false,
+    "en_cierre": false
+  },
+  "literales": [],
+  "_literales_nota": "Textos que deben copiarse tal cual (título, pregunta, objetivo, citas). El verificador los exime de las búsquedas de redacción y del recuento de palabras."
+}

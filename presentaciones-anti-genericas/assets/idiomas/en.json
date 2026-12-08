@@ -1,0 +1,80 @@
+{
+  "_nota": "Patrones editoriales para revisar en contexto. Las entradas de comodines, conectores y causales son frases literales. Las otras listas contienen expresiones regulares.",
+  "_fuentes": [
+    "https://arxiv.org/html/2410.16107v2",
+    "https://arxiv.org/html/2406.07016v4",
+    "https://www.stylemanual.gov.au/style-manual-resources/quick-guides/quick-guide-plain-language",
+    "https://www.assertion-evidence.com/"
+  ],
+  "comodines": [
+    "delve",
+    "delve into",
+    "crucial",
+    "pivotal",
+    "robust",
+    "seamless",
+    "comprehensive",
+    "insightful",
+    "actionable insights",
+    "cutting-edge",
+    "game-changing",
+    "transformative",
+    "revolutionary",
+    "leverage",
+    "unlock",
+    "underscores",
+    "foster",
+    "showcasing",
+    "paramount"
+  ],
+  "formulas": [
+    "\\bnot\\s+(?:just|only)\\b[^.!?]{1,120}\\bbut(?:\\s+also)?\\b",
+    "\\bit(?:['’]s|\\s+is)\\s+not\\s+about\\b[^.!?]{1,120}\\b(?:it(?:['’]s|\\s+is)\\s+about|but\\s+about)\\b",
+    "\\bin\\s+today(?:['’]s)?\\s+rapidly\\s+evolving\\b",
+    "\\bimagine\\s+a\\s+world\\b"
+  ],
+  "conectores": [
+    "it is important to note",
+    "it's important to note",
+    "it’s important to note",
+    "it should be noted",
+    "worth noting",
+    "in summary",
+    "in conclusion",
+    "needless to say",
+    "ultimately"
+  ],
+  "titulo_pregunta": [
+    "\\?\\s*$",
+    "^\\s*(?:why|how|what|where|when|which|who)\\b"
+  ],
+  "tipografia": {
+    "raya": "—",
+    "comillas_rectas": "\""
+  },
+  "causales": [
+    "cause",
+    "causes",
+    "caused",
+    "affect",
+    "affects",
+    "drive",
+    "drives",
+    "determine",
+    "determines",
+    "predict",
+    "predicts",
+    "lead to",
+    "leads to",
+    "result in",
+    "results in",
+    "increase",
+    "increases",
+    "decrease",
+    "decreases",
+    "impact"
+  ],
+  "fin_guion": [
+    "^\\s*(?:#{1,6}\\s*)?(?:prepared\\s+answers|anticipated\\s+questions|questions\\s+and\\s+answers|q\\s*&\\s*a|backup\\s+questions)\\s*[:.]?\\s*$"
+  ]
+}
